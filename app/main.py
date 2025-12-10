@@ -6,6 +6,8 @@ from starlette.middleware.sessions import SessionMiddleware
 from app.routes import auth_routes, keys_routes, wallet_routes
 from app.config import get_settings
 
+import utils.transport
+import utils.session
 settings = get_settings()
 
 app = FastAPI(
